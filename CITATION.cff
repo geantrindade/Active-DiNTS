@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite the preprint below."
+title: "Active-DiNTS"
+type: software
+authors: &authors
+  - family-names: Pereira
+    given-names: Gean Trindade
+  - family-names: Urruty
+    given-names: Thierry
+  - family-names: Visani
+    given-names: Muriel
+  - family-names: Carvalho
+    name-particle: de
+    given-names: "André C. P. L. F."
+repository-code: "https://github.com/geantrindade/Active-DiNTS"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Active-DiNTS: Active Differentiable Network Topology Search"
+  authors: *authors
+  year: 2026
+  month: 10
+  journal: "arXiv preprint arXiv:2610.04787"
+  url: "https://arxiv.org/abs/2610.04787"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.04787"
+      description: "arXiv preprint"
